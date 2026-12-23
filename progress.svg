@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="20">
+  <clipPath id="round"><rect width="400" height="20" rx="10"/></clipPath>
+  <g clip-path="url(#round)">
+    <rect width="400" height="20" fill="#6e7681"/>
+    <rect width="49" height="20" fill="#1f6feb"/>
+  </g>
+</svg>
