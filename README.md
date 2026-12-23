@@ -38,7 +38,7 @@ Corrections are very welcome, especially from Filipino speakers. Open an issue o
 
 ## Say thanks
 
-I'm not really doing this for any commercial purpose whatnot, but if you want to say thanks... I could use some subs and likes on my CODM YouTube account :)
+I'm not really doing this for any commercial purpose whatnot, but if you do want to say thanks... I could use some subs and likes on my CODM YouTube account... Just subscribe and a like on any video would do :)
 
 **[IsRAEL CODM (@IsRAELCODM_ng)](https://www.youtube.com/@IsRAELCODM_ng)**
 
