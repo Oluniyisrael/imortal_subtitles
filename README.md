@@ -14,7 +14,8 @@ I just started this today (23/12/2026), so I have a really long way to go. The f
 
 **18 / 148 episodes reviewed (12.2%)**
 
-![Progress](https://img.shields.io/badge/reviewed-18%2F148%20(12.2%25)-blue) 12.2%
+![Progress](https://img.shields.io/badge/reviewed-18%2F148%20(12.2%25)-blue)
+
 
 | Episodes | State |
 |---|---|
