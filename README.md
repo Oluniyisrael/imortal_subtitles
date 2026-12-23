@@ -10,7 +10,7 @@ I really don't understand why ABS-CBN Entertainment wouldn't add English subtitl
 
 ## Status
 
-I just started this today, so I have a really long way to go. The folders that have "subtitles" in the name are the subtitles I have gone through to try and perfect. The ones without it are raw machine translated, so they may not really make sense.
+I just started this today (23/12/2026), so I have a really long way to go. The folders that have "subtitles" in the name are the subtitles I have gone through to try and perfect. The ones without it are raw machine translated, so they may not really make sense.
 
 | Episodes | State |
 |---|---|
