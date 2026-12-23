@@ -13,12 +13,14 @@ I really don't understand why ABS-CBN Entertainment wouldn't add English subtitl
 I just started this today (23/12/2026), so I have a really long way to go. The folders that have "subtitles" in the name are the subtitles I have gone through to try and perfect. The ones without it are raw machine translated, so they may not really make sense.
 
 **18 / 148 episodes reviewed (12.2%)**
-<progress value="18" max="148"></progress>
-| **Total** | **148** |
+
+![Progress](https://img.shields.io/badge/reviewed-18%2F148%20(12.2%25)-blue) 12.2%
+
 | Episodes | State |
 |---|---|
-| 1–18 | Ones I've gone through so far at the time of making this readme to try and perfect (folders ending in `subtitles`) |
-| 19–148 | Raw machine translated, so they may not really make sense |
+| 1–18 | Reviewed and improved (folders ending in `subtitles`) |
+| 19–148 | Raw machine translation, may not always make sense |
+| **Total** | **148** |
 
 I'm still going through as I watch it so I perfect the subtitles as I watch.
 
