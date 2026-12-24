@@ -355,11 +355,11 @@ Thank you.
 
 89
 00:04:10,260 --> 00:04:10,980
-Mr.
+Mrs. Ragosa,
 
 90
 00:04:11,080 --> 00:04:11,440
-Ragosa,
+Mrs. Ragosa,
 
 91
 00:04:13,320 --> 00:04:15,640
@@ -459,11 +459,11 @@ Just come to this.
 
 115
 00:05:10,440 --> 00:05:11,580
-It's Ms.
+It's Ms. Zaragoza's birthday party.
 
 116
 00:05:11,640 --> 00:05:12,040
-Zaragoza's birthday party.
+It's Ms. Zaragoza's birthday party.
 
 117
 00:05:13,460 --> 00:05:14,480
