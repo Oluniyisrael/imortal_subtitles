@@ -133,25 +133,25 @@ Mr. Rodriguez!
 00:02:55,500 --> 00:02:56,220
 Mr. Rodriguez!
 
-34
+33
 00:02:58,580 --> 00:02:59,900
-Don't stray any farther!
+Don't pass out on me again!
 
-35
+34
 00:03:00,060 --> 00:03:01,400
-You're safe, you're safe, you're safe!
+You're safe now, you're safe, you're safe.
 
 36
-00:03:20,020 --> 00:03:20,480
-Dines!
+00:03:20,020 --> 00:03:21,480
+Let's go that way!
 
 37
 00:03:20,640 --> 00:03:20,820
-Dines!
+[Dines!]
 
 38
-00:03:20,820 --> 00:03:21,000
-Dines!
+00:03:33,820 --> 00:03:34,400
+Come, Come on!
 
 39
 00:03:45,360 --> 00:03:46,140
